@@ -36,7 +36,7 @@ Element HYP uses proof of stake with the X11 algorithm. Blocks arrive about ever
 
 The application gives you the full set of wallet tools: Send and Receive, Coin Control for splitting coins into smaller blocks, a Stake Calculator, Encrypt Wallet..., Unlock Wallet For PoS..., Backup Wallet..., and a Debug console with commands such as `getstakingstatus`, `getblockcount`, `getconnectioncount` and `getpeerinfo`.
 
-## What you can do with the wallet
+## What you can do with the wallet.
 
 Download the right file and check it. The [Element HYP wallet download](https://github.com/element-hyp-network/element-hyp-wallet-guide/blob/HEAD/element-hyp-wallet-download.md) page explains each release file, and [verify the SHA-256 checksum](https://github.com/element-hyp-network/element-hyp-wallet-guide/blob/HEAD/element-hyp-wallet-verify-sha256.md) shows how to compare the file with the published value on Windows, macOS and Linux.
 
